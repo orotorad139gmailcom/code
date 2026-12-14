@@ -1,0 +1,39 @@
+.logo{
+    color: #B34E30;
+    margin-left: 50px;
+}
+.discover_craftly_btn {
+    font-size: 15px;
+    color: white;
+    background-color: #B34E30;
+    border-radius:  9px;
+    width: 400px;
+    height: 40px;
+    border: 0;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+    transition: backgroun-color 0.2s ease;
+}
+.discover_craftly_btn:hover {
+    background-color: #702008;
+}
+
+header{
+    border-bottom: 1px solid;
+    border-color: dimgray;
+    border-radius: 50px;
+}  
+
+body{
+    background-color: beige;
+}
+
+.welcome_page_img{
+    width: 500px;
+    height: auto;
+    border-radius: 50px;
+}
+
+.body_text{
+    
+}
