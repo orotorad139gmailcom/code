@@ -157,6 +157,15 @@ body{
  @meta (max-width: 768px){
     .login_container{
         flex-direction: column;
+    }
+
+    .login_photo{
+        width: 90%;
+    }
+
+    body{
+        display: flex;
+        flex-direction: column;
         justify-content: center;
-}
+    }
 }
