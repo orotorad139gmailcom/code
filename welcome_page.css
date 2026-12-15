@@ -68,4 +68,8 @@ body{
 
 @media (max-width: 768px){
     .welcome_container{flex-direction: column;}
+  
+    .welcome_page_img{
+        width : 100%;
+}
 }
