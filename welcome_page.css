@@ -74,6 +74,9 @@ body{
     }
     
     body {
+        display: flex;
+        align-itmes: center;
         justify-content: center;
+        flex-direction: column;
     }
 }
