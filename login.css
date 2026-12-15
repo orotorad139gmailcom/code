@@ -154,3 +154,9 @@ body{
 .dont-have-account-btn:hover{
     color: #802307;
 }
+ @meta (max-width: 768px){
+    . login_container{
+        flex-direction: column;
+        justify-content: center;
+}
+}
