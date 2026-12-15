@@ -79,4 +79,8 @@ body{
         justify-content: center;
         flex-direction: column;
     }
+
+    .discover_craftly_btn{
+        width: 50%;
+    }
 }
